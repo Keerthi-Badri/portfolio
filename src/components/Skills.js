@@ -11,9 +11,7 @@ import {
     FaDatabase
 } from 'react-icons/fa';
 
-import { SiMysql, SiFlask, SiLangchain,
-    SiChroma,
-    SiOllama} from 'react-icons/si';
+import { SiMysql, SiFlask } from 'react-icons/si';
 
 const Skills = () => {
     const skillCategories = [
