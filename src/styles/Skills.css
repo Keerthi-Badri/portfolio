@@ -1,0 +1,138 @@
+.skills {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.05) 0%, rgba(124, 58, 237, 0.03) 100%);
+}
+
+.skills-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.skill-category {
+    background: rgba(79, 70, 229, 0.05);
+    border: 1px solid rgba(79, 70, 229, 0.2);
+    padding: 2rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+    background: rgba(79, 70, 229, 0.1);
+    border-color: rgba(79, 70, 229, 0.4);
+    transform: translateY(-5px);
+}
+
+.category-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #4f46e5;
+}
+
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* Skill Card */
+.skill-item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+    background: #f3f4f6;
+}
+
+/* Icon */
+.skill-icon {
+    font-size: 2rem;
+    color: #2563eb;
+    min-width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Info */
+.skill-info {
+    flex: 1;
+}
+
+/* Name */
+.skill-name {
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
+}
+
+/* Skill level text */
+.skill-level {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* Progress bar */
+.skill-bar {
+    width: 100%;
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 6px 0;
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    border-radius: 10px;
+    transition: width 0.8s ease-in-out;
+}
+
+.additional-skills {
+    background: rgba(79, 70, 229, 0.08);
+    border: 1px solid rgba(79, 70, 229, 0.2);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.additional-skills h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #2563EB;
+}
+
+.additional-skills p {
+    color: #a1a1aa;
+    font-size: 1.1rem;
+}
+
+@media screen and (max-width: 768px) {
+    .skills {
+        padding: 3rem 1rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-item {
+        gap: 1rem;
+    }
+}
